@@ -1,0 +1,4 @@
+requests
+aiohttp
+fake-useragent
+rich
